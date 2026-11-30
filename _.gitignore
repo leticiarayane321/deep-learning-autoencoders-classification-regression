@@ -1,0 +1,16 @@
+# Dados baixados automaticamente pelo notebook
+UCI HAR Dataset/
+har.zip
+UCI HAR Dataset.zip
+*.npz
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+Thumbs.db

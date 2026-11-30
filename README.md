@@ -2,7 +2,7 @@
 
 Projeto da disciplina **DCA3606 – Inteligência Artificial** (UFRN) que compara cinco abordagens em dois problemas com sinais temporais: um de **classificação** e um de **regressão**.
 
-**Colaboradores:** Leticia Rayane Pereira da Silva, Pedro Augusto Ricardo de Souza, Julio dos Anjos Lucas Moura
+**Integrantes:** Leticia Rayane Pereira da Silva, Pedro Augusto Ricardo de Souza, Julio dos Anjos Lucas Moura
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SEU_USUARIO/NOME_DO_REPOSITORIO/blob/main/notebooks/PROJETO_2_IA_organizado.ipynb)
 
